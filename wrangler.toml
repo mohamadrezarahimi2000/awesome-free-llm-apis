@@ -1,0 +1,7 @@
+name = "free-ai-api-gateway"
+main = "src/index.js"
+compatibility_date = "2026-12-21"
+
+[vars]
+UPSTREAM_BASE_URL = "https://openrouter.ai/api/v1"
+UPSTREAM_MODEL = "openrouter/free"
