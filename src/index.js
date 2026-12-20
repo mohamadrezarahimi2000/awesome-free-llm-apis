@@ -50,7 +50,7 @@ export default {
       return json({ error: { message: "The messages array is required" } }, 400);
     }
 
-    const base = env.UPSTREAM_BASE_URL.replace(/\\/+$/, "");
+    const base = env.UPSTREAM_BASE_URL.replace(/\/+$/, "");
     const upstreamUrl = `${base}/chat/completions`;
     const upstreamBody = {
       ...body,
